@@ -1,0 +1,58 @@
+h1{
+    color: red;
+    text-align:center ;
+    /* text-decoration: underline; */
+    /* text-decoration: overline; */
+    /* text-decoration: line-through; */
+}
+h2{
+    color: blue;
+    text-align: center;
+}
+p{
+    font-weight: 800;
+    /* line-height: normal; */
+    line-height: 2.5;
+    /* letter-spacing: 10px; */
+    font-size: 20px;
+}
+/* #myid p{
+background-color: green;
+color:aliceblue;
+} */
+input[type=text]{
+   color: red;
+}
+input[type=password]{
+    color: green;
+}
+button:hover{
+    background-color: green
+
+    
+}
+/* ol:hover{
+    background-color: yellowgreen;
+} */
+/* ol:active{
+    background-color: red;
+} */
+button:active{
+    background-color:pink;
+}
+
+input[type="radio"]:checked+label{
+  color: red;
+
+}
+/* li::first-letter{
+    color:red;
+} */
+
+/* p::first-line{
+    color:red;
+} */
+
+p::selection{
+    color: red;
+}
